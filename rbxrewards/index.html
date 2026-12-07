@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for RBX Rewards by Fanta Apps.">
+  <title>RBX Rewards Privacy Policy | Fanta Apps</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17362e; background: #f0f7f3; }
+    body { max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; }
+    main { padding: 28px; border-radius: 20px; background: #fff; box-shadow: 0 8px 32px #16362d12; }
+    h1 { margin-top: 0; color: #17624f; }
+    label { display: block; margin-bottom: 24px; font-weight: 600; }
+    select { margin-left: 8px; padding: 8px; border: 1px solid #9db8aa; border-radius: 8px; font: inherit; }
+    .policy[hidden] { display: none; }
+    h2 { margin-top: 1.7em; font-size: 1.1rem; }
+    a { color: #17624f; }
+    footer { margin-top: 24px; color: #50665e; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <label for="language">Language
+    <select id="language" aria-label="Policy language">
+      <option value="zh-TW">繁體中文</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="pt">Português</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+    </select>
+  </label>
+
+  <section class="policy" data-lang="zh-TW">
+    <h1>RBX Rewards 隱私權政策</h1>
+    <p>最後更新：2026 年 12 月 7 日</p>
+    <p>RBX Rewards 是 Fanta Apps 提供的免費 App。你可以透過每日簽到、轉盤、問答、任務和觀看獎勵廣告賺取金幣，再用金幣兌換 Robux 或禮物卡。RBX Rewards 是 Fanta Apps 的獨立 App，與 Roblox Corporation 沒有附屬、贊助或代言關係；Robux 是 Roblox Corporation 的商標。</p>
+
+    <h2>匿名帳戶與我們收集的資料</h2>
+    <p>使用 RBX Rewards 不需要姓名、電子郵件地址、電話號碼或密碼。首次開啟 App 時，系統會自動建立一個匿名帳戶（隨機產生的帳戶識別碼），不連結到你的任何個人身分。重新安裝 App 會建立新帳戶，金幣不會延續。</p>
+    <p>為了讓金幣、簽到與兌換正常運作，你的匿名帳戶資料會儲存在 Google Cloud Firestore（伺服器位於亞洲東部 asia-east1），包括：金幣餘額與累計獲得金幣、登入日期與連續簽到天數、轉盤使用次數、獎勵廣告觀看次數、問答作答紀錄、已領取的任務、你的推薦碼與推薦狀態，以及兌換紀錄。這些資料只會用來提供 App 功能、防止濫用與處理兌換，不會出售或提供給廣告商。</p>
+    <p>App 本身不能直接寫入資料庫，所有金幣與兌換的變更都由我們自己的伺服器（rbx-api.genai.com.tw）驗證後執行，資料傳輸均加密。</p>
+
+    <h2>兌換時你提供的資料</h2>
+    <p>兌換 Robux 時，你需要提供你的 Roblox 帳號名稱和 Game Pass 網址，我們用這些資料把 Robux 發到你的帳號。兌換禮物卡時，你選擇面額（台灣 NT$300 或美國 US$5，依裝置地區提供），禮物卡序號準備好後會在 App 內顯示給你。兌換紀錄（兌換項目、金額、狀態與時間）會與你的匿名帳戶一起保存，以便查詢兌換進度。</p>
+
+    <h2>推薦</h2>
+    <p>每個帳戶都有一組 8 字元的隨機推薦碼，你可以在 App「邀請好友」頁面查看、複製並自行分享。輸入朋友的推薦碼時，兩個帳戶會連結起來發放推薦獎勵。我們不會讀取你的通訊錄，也不會取得你朋友的聯絡資料。</p>
+
+    <h2>廣告與 Google 處理的資訊</h2>
+    <p>RBX Rewards 使用 Google Mobile Ads 顯示橫幅廣告與獎勵廣告。Google Mobile Ads SDK 可能會收集並分享廣告識別碼、IP 位址、廣告互動、診斷資訊，以及裝置或帳戶識別碼，用於提供及衡量廣告、分析與防詐欺。IP 位址可能用於估算大致位置。Google 會加密傳輸中的 SDK 資料。詳情請參閱<a href="https://policies.google.com/privacy"> Google 隱私權政策</a>。</p>
+    <p>看完獎勵廣告後，AdMob 會傳送一個經過簽名驗證的伺服器端回呼到我們的伺服器（rbx-api.genai.com.tw），內容包括廣告單元、獎勵項目、交易編號與你的匿名帳戶識別碼，用來發放金幣或轉盤次數。這個回呼只用於發放獎勵。</p>
+    <p>你可以在裝置的 Google 設定或 Google 帳戶中管理廣告個人化。本 App 顯示 SDK 提供的廣告，沒有自己的廣告關閉設定。</p>
+
+    <h2>防濫用驗證</h2>
+    <p>為防止機器人與刷金幣，App 使用 Firebase App Check 與 Google Play Integrity 驗證請求確實來自真正的 App 安裝。Play Integrity 會處理裝置完整性相關訊號，詳情請參閱 Google 的相關說明。</p>
+
+    <h2>本機資料</h2>
+    <p>你的語言偏好儲存在裝置上。RBX Rewards 不使用自己的分析服務或當機回報服務。</p>
+
+    <h2>資料保存與刪除</h2>
+    <p>你可以在 App「關於」頁面刪除帳號。刪除後，你的匿名帳號資料會永久刪除，包括金幣、簽到與問答紀錄、任務、推薦碼與兌換紀錄，且無法復原。重新開啟 App 會建立一個全新的帳號。</p>
+
+    <h2>年齡限制</h2>
+    <p>RBX Rewards 僅供 18 歲以上成人使用。我們不向未滿 18 歲者提供服務，也不會刻意收集未滿 18 歲者的資料。</p>
+
+    <h2>政策變更與聯絡方式</h2>
+    <p>若 App 或服務有所變更，本政策可能隨之更新。如有問題，請寄信至 <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>。</p>
+  </section>
+
+  <section class="policy" data-lang="en" hidden>
+    <h1>RBX Rewards Privacy Policy</h1>
+    <p>Last updated: December 7, 2026</p>
+    <p>RBX Rewards is a free app from Fanta Apps. You earn coins through daily check-ins, the prize wheel, quizzes, tasks, and watching rewarded ads, and you can redeem coins for Robux or gift cards. RBX Rewards is an independent app by Fanta Apps and is not affiliated with, sponsored by, or endorsed by Roblox Corporation; Robux is a trademark of Roblox Corporation.</p>
+
+    <h2>Anonymous account and information we collect</h2>
+    <p>RBX Rewards does not ask for your name, email address, phone number, or password. When you first open the app, an anonymous account is created automatically (a randomly generated account identifier) and is not linked to your identity. Reinstalling the app creates a new account, and coins do not carry over.</p>
+    <p>To make coins, check-ins, and redemptions work, your anonymous account data is stored in Google Cloud Firestore (servers in asia-east1, Asia East), including: coin balance and lifetime coins earned, login dates and check-in streak, wheel spins used, rewarded ad views, quiz answers, claimed tasks, your referral code and referral status, and redemption records. This data is used only to provide the app's features, prevent abuse, and process redemptions. It is not sold or shared with advertisers.</p>
+    <p>The app cannot write to the database directly. All coin and redemption changes are verified and applied by our own server (rbx-api.genai.com.tw), and data is encrypted in transit.</p>
+
+    <h2>Information you provide when redeeming</h2>
+    <p>To redeem Robux, you provide your Roblox account name and Game Pass URL so we can send the Robux to your account. To redeem a gift card, you choose a denomination (NT$300 in Taiwan or US$5 in the United States, depending on your device region); the gift card code is shown to you inside the app when it is ready. Redemption records (item, amount, status, and time) are kept with your anonymous account so you can check redemption progress.</p>
+
+    <h2>Referrals</h2>
+    <p>Each account has a random 8-character referral code, which you can view and copy on the app's Invite Friends screen and share yourself. When you enter a friend's code, the two accounts are linked so the referral reward can be granted. We do not read your contacts and do not obtain your friends' contact details.</p>
+
+    <h2>Advertising and information processed by Google</h2>
+    <p>RBX Rewards uses Google Mobile Ads to show banner ads and rewarded ads. The Google Mobile Ads SDK may collect and share advertising ID, IP address, ad interactions, diagnostic information, and device or account identifiers for advertising delivery and measurement, analytics, and fraud prevention. An IP address may be used to estimate general location. Google encrypts SDK data in transit. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for details.</p>
+    <p>After you watch a rewarded ad, AdMob sends a signature-verified server-side callback to our server (rbx-api.genai.com.tw) containing the ad unit, reward item, transaction ID, and your anonymous account identifier, so coins or wheel spins can be granted. This callback is used only to grant the reward.</p>
+    <p>You can manage advertising personalization in your device's Google settings or your Google account. The app shows ads as served by the SDK and does not offer its own ad opt-out setting.</p>
+
+    <h2>Abuse prevention</h2>
+    <p>To prevent bots and coin farming, the app uses Firebase App Check and Google Play Integrity to verify that requests come from a genuine app installation. Play Integrity processes device integrity signals; see Google's documentation for details.</p>
+
+    <h2>Local data</h2>
+    <p>Your language preference is stored on your device. RBX Rewards does not use its own analytics or crash reporting service.</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>You can delete your account from the About page in the app. Deletion permanently removes your anonymous account data, including coins, login and quiz history, tasks, referral code, and redemption records, and cannot be undone. Opening the app again creates a brand-new account.</p>
+
+    <h2>Age requirement</h2>
+    <p>RBX Rewards is for adults aged 18 and over only. We do not provide the app to anyone under 18, and we do not knowingly collect information from anyone under 18.</p>
+
+    <h2>Changes and contact</h2>
+    <p>This policy may be updated when the app or its services change. Questions can be sent to <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>.</p>
+  </section>
+
+  <section class="policy" data-lang="es" hidden>
+    <h1>Política de privacidad de RBX Rewards</h1>
+    <p>Última actualización: 7 de diciembre de 2026</p>
+    <p>RBX Rewards es una aplicación gratuita de Fanta Apps. Ganas monedas con registros diarios, la ruleta de premios, cuestionarios, tareas y viendo anuncios con recompensa, y puedes canjear las monedas por Robux o tarjetas de regalo. RBX Rewards es una aplicación independiente de Fanta Apps y no está afiliada a Roblox Corporation, ni patrocinada ni respaldada por ella; Robux es una marca comercial de Roblox Corporation.</p>
+
+    <h2>Cuenta anónima y datos que recopilamos</h2>
+    <p>RBX Rewards no solicita tu nombre, dirección de correo electrónico, número de teléfono ni contraseña. Al abrir la aplicación por primera vez, se crea automáticamente una cuenta anónima (un identificador de cuenta generado aleatoriamente) que no está vinculada a tu identidad. Reinstalar la aplicación crea una cuenta nueva y las monedas no se transfieren.</p>
+    <p>Para que las monedas, los registros y los canjes funcionen, los datos de tu cuenta anónima se almacenan en Google Cloud Firestore (servidores en asia-east1, Asia Oriental), incluidos: el saldo de monedas y las monedas ganadas en total, las fechas de inicio de sesión y la racha de registros, los giros de la ruleta utilizados, los anuncios con recompensa vistos, las respuestas de los cuestionarios, las tareas reclamadas, tu código de recomendación y tu estado de recomendación, y los registros de canje. Estos datos se utilizan únicamente para prestar las funciones de la aplicación, prevenir abusos y procesar canjes. No se venden ni se comparten con anunciantes.</p>
+    <p>La aplicación no puede escribir directamente en la base de datos. Todos los cambios de monedas y canjes los verifica y aplica nuestro propio servidor (rbx-api.genai.com.tw), y los datos se cifran durante la transmisión.</p>
+
+    <h2>Datos que proporcionas al canjear</h2>
+    <p>Para canjear Robux, proporcionas el nombre de tu cuenta de Roblox y la URL de tu Game Pass para que podamos enviar los Robux a tu cuenta. Para canjear una tarjeta de regalo, eliges una denominación (NT$300 en Taiwán o US$5 en Estados Unidos, según la región de tu dispositivo); el código de la tarjeta de regalo se muestra dentro de la aplicación cuando está listo. Los registros de canje (artículo, importe, estado y hora) se guardan con tu cuenta anónima para que puedas consultar el progreso del canje.</p>
+
+    <h2>Recomendaciones</h2>
+    <p>Cada cuenta tiene un código de recomendación aleatorio de 8 caracteres, que puedes ver y copiar en la pantalla Invitar amigos de la aplicación y compartirlo tú mismo. Cuando introduces el código de un amigo, las dos cuentas se vinculan para conceder la recompensa de recomendación. No leemos tus contactos ni obtenemos los datos de contacto de tus amigos.</p>
+
+    <h2>Publicidad e información procesada por Google</h2>
+    <p>RBX Rewards utiliza Google Mobile Ads para mostrar anuncios de banner y anuncios con recompensa. El SDK de Google Mobile Ads puede recopilar y compartir el identificador de publicidad, la dirección IP, las interacciones con anuncios, información de diagnóstico e identificadores de dispositivo o cuenta para la entrega y medición de anuncios, análisis y prevención de fraude. Una dirección IP puede utilizarse para estimar la ubicación general. Google cifra los datos del SDK durante la transmisión. Consulta la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a> para obtener más información.</p>
+    <p>Después de ver un anuncio con recompensa, AdMob envía una devolución de llamada del lado del servidor verificada mediante firma a nuestro servidor (rbx-api.genai.com.tw) con la unidad de anuncios, el artículo de recompensa, el identificador de transacción y tu identificador de cuenta anónima, para conceder monedas o giros de la ruleta. Esta devolución de llamada se utiliza únicamente para conceder la recompensa.</p>
+    <p>Puedes gestionar la personalización de anuncios en los ajustes de Google de tu dispositivo o en tu cuenta de Google. La aplicación muestra los anuncios tal como los sirve el SDK y no ofrece su propio ajuste para desactivar la publicidad.</p>
+
+    <h2>Prevención de abusos</h2>
+    <p>Para prevenir bots y la acumulación fraudulenta de monedas, la aplicación utiliza Firebase App Check y Google Play Integrity para verificar que las solicitudes proceden de una instalación auténtica de la aplicación. Play Integrity procesa señales de integridad del dispositivo; consulta la documentación de Google para obtener más información.</p>
+
+    <h2>Datos locales</h2>
+    <p>Tu preferencia de idioma se almacena en tu dispositivo. RBX Rewards no utiliza su propio servicio de analítica ni de informes de fallos.</p>
+
+    <h2>Conservación y eliminación de datos</h2>
+    <p>Puedes eliminar tu cuenta desde la página Acerca de en la aplicación. La eliminación borra permanentemente los datos de tu cuenta anónima, incluidas las monedas, el historial de inicios de sesión y cuestionarios, las tareas, el código de recomendación y los registros de canje, y no se puede deshacer. Al volver a abrir la aplicación se crea una cuenta completamente nueva.</p>
+
+    <h2>Requisito de edad</h2>
+    <p>RBX Rewards es solo para adultos mayores de 18 años. No prestamos el servicio a menores de 18 años ni recopilamos conscientemente información de menores de 18 años.</p>
+
+    <h2>Cambios y contacto</h2>
+    <p>Esta política puede actualizarse cuando cambien la aplicación o sus servicios. Las preguntas pueden enviarse a <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>.</p>
+  </section>
+
+  <section class="policy" data-lang="pt" hidden>
+    <h1>Política de Privacidade do RBX Rewards</h1>
+    <p>Última atualização: 7 de dezembro de 2026</p>
+    <p>O RBX Rewards é um aplicativo gratuito da Fanta Apps. Você ganha moedas com check-ins diários, a roleta de prêmios, questionários, tarefas e assistindo a anúncios recompensados, e pode trocar as moedas por Robux ou cartões-presente. O RBX Rewards é um aplicativo independente da Fanta Apps e não é afiliado à Roblox Corporation, nem patrocinado ou endossado por ela; Robux é uma marca comercial da Roblox Corporation.</p>
+
+    <h2>Conta anônima e informações que coletamos</h2>
+    <p>O RBX Rewards não pede seu nome, endereço de e-mail, número de telefone ou senha. Ao abrir o aplicativo pela primeira vez, uma conta anônima é criada automaticamente (um identificador de conta gerado aleatoriamente) e não está vinculada à sua identidade. Reinstalar o aplicativo cria uma nova conta, e as moedas não são transferidas.</p>
+    <p>Para que moedas, check-ins e resgates funcionem, os dados da sua conta anônima são armazenados no Google Cloud Firestore (servidores em asia-east1, Leste da Ásia), incluindo: saldo de moedas e total de moedas ganhas, datas de login e sequência de check-ins, giros da roleta usados, anúncios recompensados assistidos, respostas de questionários, tarefas resgatadas, seu código de indicação e status de indicação, e registros de resgate. Esses dados são usados apenas para fornecer os recursos do aplicativo, evitar abusos e processar resgates. Não são vendidos nem compartilhados com anunciantes.</p>
+    <p>O aplicativo não pode gravar diretamente no banco de dados. Todas as alterações de moedas e resgates são verificadas e aplicadas pelo nosso próprio servidor (rbx-api.genai.com.tw), e os dados são criptografados em trânsito.</p>
+
+    <h2>Informações que você fornece ao resgatar</h2>
+    <p>Para resgatar Robux, você informa o nome da sua conta Roblox e a URL do seu Game Pass para que possamos enviar os Robux para a sua conta. Para resgatar um cartão-presente, você escolhe um valor (NT$300 em Taiwan ou US$5 nos Estados Unidos, conforme a região do seu dispositivo); o código do cartão-presente é exibido dentro do aplicativo quando estiver pronto. Os registros de resgate (item, valor, status e hora) são mantidos com a sua conta anônima para que você possa acompanhar o andamento do resgate.</p>
+
+    <h2>Indicações</h2>
+    <p>Cada conta tem um código de indicação aleatório de 8 caracteres, que você pode ver e copiar na tela Convidar amigos do aplicativo e compartilhar por conta própria. Ao inserir o código de um amigo, as duas contas são vinculadas para que a recompensa de indicação seja concedida. Não lemos seus contatos nem obtemos os dados de contato de seus amigos.</p>
+
+    <h2>Publicidade e informações processadas pelo Google</h2>
+    <p>O RBX Rewards usa o Google Mobile Ads para exibir anúncios em banner e anúncios recompensados. O SDK do Google Mobile Ads pode coletar e compartilhar ID de publicidade, endereço IP, interações com anúncios, informações de diagnóstico e identificadores de dispositivo ou conta para veiculação e medição de anúncios, análise e prevenção de fraudes. Um endereço IP pode ser usado para estimar a localização geral. O Google criptografa os dados do SDK em trânsito. Consulte a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> para mais detalhes.</p>
+    <p>Depois de assistir a um anúncio recompensado, o AdMob envia um callback do lado do servidor verificado por assinatura para o nosso servidor (rbx-api.genai.com.tw) contendo a unidade de anúncio, o item de recompensa, o ID da transação e o seu identificador de conta anônima, para conceder moedas ou giros da roleta. Esse callback é usado apenas para conceder a recompensa.</p>
+    <p>Você pode gerenciar a personalização de anúncios nas configurações do Google do seu dispositivo ou na sua conta do Google. O aplicativo exibe os anúncios conforme fornecidos pelo SDK e não oferece uma opção própria para desativar anúncios.</p>
+
+    <h2>Prevenção de abusos</h2>
+    <p>Para evitar bots e acúmulo fraudulento de moedas, o aplicativo usa o Firebase App Check e o Google Play Integrity para verificar se as solicitações vêm de uma instalação genuína do aplicativo. O Play Integrity processa sinais de integridade do dispositivo; consulte a documentação do Google para mais detalhes.</p>
+
+    <h2>Dados locais</h2>
+    <p>Sua preferência de idioma é armazenada no seu dispositivo. O RBX Rewards não usa serviço próprio de análise nem de relatórios de falhas.</p>
+
+    <h2>Retenção e exclusão de dados</h2>
+    <p>Você pode excluir sua conta na página Sobre do aplicativo. A exclusão remove permanentemente os dados da sua conta anônima, incluindo moedas, histórico de login e questionários, tarefas, código de indicação e registros de resgate, e não pode ser desfeita. Abrir o aplicativo novamente cria uma conta totalmente nova.</p>
+
+    <h2>Requisito de idade</h2>
+    <p>O RBX Rewards é destinado apenas a adultos com 18 anos ou mais. Não fornecemos o aplicativo a menores de 18 anos nem coletamos intencionalmente informações de menores de 18 anos.</p>
+
+    <h2>Alterações e contato</h2>
+    <p>Esta política pode ser atualizada quando o aplicativo ou seus serviços mudarem. Dúvidas podem ser enviadas para <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>.</p>
+  </section>
+
+  <section class="policy" data-lang="ja" hidden>
+    <h1>RBX Rewards プライバシーポリシー</h1>
+    <p>最終更新日：2026年12月7日</p>
+    <p>RBX Rewards は Fanta Apps が提供する無料アプリです。デイリーチェックイン、プライズホイール、クイズ、タスク、リワード広告の視聴でコインを獲得し、Robux やギフトカードと交換できます。RBX Rewards は Fanta Apps の独立したアプリであり、Roblox Corporation との提携・スポンサー・推奨関係はありません。Robux は Roblox Corporation の商標です。</p>
+
+    <h2>匿名アカウントと収集する情報</h2>
+    <p>RBX Rewards では、氏名、メールアドレス、電話番号、パスワードは不要です。アプリを初めて開くと、匿名アカウントが自動的に作成されます（ランダムに生成されたアカウント識別子で、あなたの身元には結び付きません）。アプリを再インストールすると新しいアカウントが作成され、コインは引き継がれません。</p>
+    <p>コイン、チェックイン、交換を機能させるため、匿名アカウントのデータは Google Cloud Firestore（サーバーは asia-east1、東アジア）に保存されます。内容は、コイン残高と累計獲得コイン、ログイン日とチェックイン連続日数、使用したホイールの回転数、視聴したリワード広告の回数、クイズの回答、受け取ったタスク、あなたの紹介コードと紹介状況、交換記録です。これらのデータは、アプリの機能提供、不正利用の防止、交換処理のためだけに使用され、販売したり広告主に共有したりすることはありません。</p>
+    <p>アプリからデータベースに直接書き込むことはできません。コインと交換のすべての変更は、当社のサーバー（rbx-api.genai.com.tw）が検証して適用し、データは転送時に暗号化されます。</p>
+
+    <h2>交換時に提供する情報</h2>
+    <p>Robux と交換するには、Roblox アカウント名と Game Pass の URL を提供していただきます。これにより、あなたのアカウントに Robux を送ることができます。ギフトカードと交換するには、金額を選択します（台湾は NT$300、米国は US$5、デバイスの地域によります）。ギフトカードのコードは、準備ができたらアプリ内に表示されます。交換記録（品目、金額、ステータス、時刻）は匿名アカウントとともに保存され、交換の進捗を確認できます。</p>
+
+    <h2>紹介</h2>
+    <p>各アカウントにはランダムな 8 文字の紹介コードがあり、アプリの「友達を招待」画面で確認・コピーして自分で共有できます。友達のコードを入力すると、2 つのアカウントが紐付けられ、紹介報酬が付与されます。連絡先を読み取ることはなく、友達の連絡先情報を取得することもありません。</p>
+
+    <h2>広告と Google が処理する情報</h2>
+    <p>RBX Rewards は Google Mobile Ads を使用してバナー広告とリワード広告を表示します。Google Mobile Ads SDK は、広告の配信と測定、分析、不正防止のために、広告 ID、IP アドレス、広告インタラクション、診断情報、デバイスまたはアカウントの識別子を収集・共有する場合があります。IP アドレスはおおよその位置の推定に使用される場合があります。Google は SDK のデータを転送時に暗号化します。詳しくは<a href="https://policies.google.com/privacy"> Google プライバシーポリシー</a>をご覧ください。</p>
+    <p>リワード広告を視聴すると、AdMob は署名検証済みのサーバーサイドコールバックを当社のサーバー（rbx-api.genai.com.tw）に送信します。内容には広告ユニット、報酬アイテム、取引 ID、あなたの匿名アカウント識別子が含まれ、コインやホイールの回転数を付与します。このコールバックは報酬の付与にのみ使用されます。</p>
+    <p>広告のパーソナライズは、デバイスの Google 設定または Google アカウントで管理できます。アプリは SDK が配信する広告を表示し、独自の広告オプトアウト設定はありません。</p>
+
+    <h2>不正利用の防止</h2>
+    <p>ボットやコインの不正取得を防ぐため、アプリは Firebase App Check と Google Play Integrity を使用し、リクエストが正規のアプリインストールからのものであることを確認します。Play Integrity はデバイスの整合性シグナルを処理します。詳しくは Google のドキュメントをご覧ください。</p>
+
+    <h2>ローカルデータ</h2>
+    <p>言語設定はデバイスに保存されます。RBX Rewards は独自の分析サービスやクラッシュレポートサービスを使用しません。</p>
+
+    <h2>データの保存と削除</h2>
+    <p>アプリの「このアプリについて」ページからアカウントを削除できます。削除すると、コイン、ログイン・クイズ履歴、タスク、紹介コード、交換記録を含む匿名アカウントのデータが完全に削除され、復元できません。アプリを再度開くと、まったく新しいアカウントが作成されます。</p>
+
+    <h2>年齢要件</h2>
+    <p>RBX Rewards は 18 歳以上の成人のみを対象としています。18 歳未満の方への提供は行わず、18 歳未満の方の情報を意図的に収集することはありません。</p>
+
+    <h2>変更とお問い合わせ</h2>
+    <p>アプリやサービスが変更された場合、このポリシーが更新されることがあります。ご質問は <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a> までお寄せください。</p>
+  </section>
+
+  <section class="policy" data-lang="ko" hidden>
+    <h1>RBX Rewards 개인정보처리방침</h1>
+    <p>최종 업데이트: 2026년 12월 7일</p>
+    <p>RBX Rewards는 Fanta Apps에서 제공하는 무료 앱입니다. 일일 출석 체크, 경품 룰렛, 퀴즈, 작업, 리워드 광고 시청으로 코인을 획득하고 Robux 또는 기프트카드로 교환할 수 있습니다. RBX Rewards는 Fanta Apps의 독립 앱이며 Roblox Corporation과 제휴, 후원, 보증 관계가 없습니다. Robux는 Roblox Corporation의 상표입니다.</p>
+
+    <h2>익명 계정과 수집하는 정보</h2>
+    <p>RBX Rewards는 이름, 이메일 주소, 전화번호, 비밀번호를 요구하지 않습니다. 앱을 처음 열면 익명 계정이 자동으로 생성됩니다(무작위로 생성된 계정 식별자이며 본인의 신원과 연결되지 않습니다). 앱을 다시 설치하면 새 계정이 생성되며 코인은 이어지지 않습니다.</p>
+    <p>코인, 출석 체크, 교환이 작동하도록 익명 계정 데이터는 Google Cloud Firestore(서버 위치 asia-east1, 동아시아)에 저장되며, 코인 잔액 및 누적 획득 코인, 로그인 날짜 및 연속 출석 일수, 사용한 룰렛 횟수, 시청한 리워드 광고 수, 퀴즈 응답 기록, 수령한 작업, 추천 코드 및 추천 상태, 교환 기록이 포함됩니다. 이 데이터는 앱 기능 제공, 악용 방지, 교환 처리에만 사용되며 판매하거나 광고주와 공유하지 않습니다.</p>
+    <p>앱에서 데이터베이스에 직접 쓸 수 없습니다. 모든 코인 및 교환 변경은 당사 서버(rbx-api.genai.com.tw)가 검증한 후 적용되며, 데이터는 전송 중 암호화됩니다.</p>
+
+    <h2>교환 시 제공하는 정보</h2>
+    <p>Robux로 교환하려면 Roblox 계정 이름과 Game Pass URL을 제공해야 하며, 이를 이용해 Robux를 회원님의 계정으로 보냅니다. 기프트카드로 교환하려면 금액을 선택합니다(대만 NT$300 또는 미국 US$5, 기기 지역에 따라 다름). 기프트카드 코드는 준비되면 앱 내에 표시됩니다. 교환 기록(항목, 금액, 상태, 시간)은 익명 계정과 함께 보관되어 교환 진행 상황을 확인할 수 있습니다.</p>
+
+    <h2>추천</h2>
+    <p>각 계정에는 무작위 8자 추천 코드가 있으며, 앱의 친구 초대 화면에서 확인하고 복사하여 직접 공유할 수 있습니다. 친구의 코드를 입력하면 두 계정이 연결되어 추천 보상이 지급됩니다. 연락처를 읽지 않으며 친구의 연락처 정보를 가져오지 않습니다.</p>
+
+    <h2>광고 및 Google이 처리하는 정보</h2>
+    <p>RBX Rewards는 Google Mobile Ads를 사용해 배너 광고와 리워드 광고를 표시합니다. Google Mobile Ads SDK는 광고 제공 및 측정, 분석, 사기 방지를 위해 광고 ID, IP 주소, 광고 상호작용, 진단 정보, 기기 또는 계정 식별자를 수집하고 공유할 수 있습니다. IP 주소는 대략적인 위치 추정에 사용될 수 있습니다. Google은 SDK 데이터를 전송 중 암호화합니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참조하세요.</p>
+    <p>리워드 광고를 시청하면 AdMob이 서명 검증된 서버 측 콜백을 당사 서버(rbx-api.genai.com.tw)로 보내며, 광고 단위, 보상 항목, 거래 ID, 익명 계정 식별자가 포함되어 코인 또는 룰렛 횟수를 지급합니다. 이 콜백은 보상 지급에만 사용됩니다.</p>
+    <p>광고 맞춤설정은 기기의 Google 설정 또는 Google 계정에서 관리할 수 있습니다. 앱은 SDK가 제공하는 광고를 표시하며 자체 광고 거부 설정은 없습니다.</p>
+
+    <h2>악용 방지</h2>
+    <p>봇 및 코인 부정 획득을 방지하기 위해 앱은 Firebase App Check와 Google Play Integrity를 사용해 요청이 진정한 앱 설치에서 온 것인지 확인합니다. Play Integrity는 기기 무결성 신호를 처리합니다. 자세한 내용은 Google 문서를 참조하세요.</p>
+
+    <h2>로컬 데이터</h2>
+    <p>언어 설정은 기기에 저장됩니다. RBX Rewards는 자체 분석 서비스나 오류 보고 서비스를 사용하지 않습니다.</p>
+
+    <h2>데이터 보관 및 삭제</h2>
+    <p>앱의 정보 페이지에서 계정을 삭제할 수 있습니다. 삭제하면 코인, 로그인 및 퀴즈 기록, 작업, 추천 코드, 교환 기록을 포함한 익명 계정 데이터가 영구적으로 삭제되며 복원할 수 없습니다. 앱을 다시 열면 완전히 새로운 계정이 생성됩니다.</p>
+
+    <h2>연령 요건</h2>
+    <p>RBX Rewards는 만 18세 이상 성인만 이용할 수 있습니다. 만 18세 미만에게는 서비스를 제공하지 않으며, 만 18세 미만의 정보를 의도적으로 수집하지 않습니다.</p>
+
+    <h2>변경 및 문의</h2>
+    <p>앱이나 서비스가 변경되면 이 정책이 업데이트될 수 있습니다. 문의 사항은 <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>으로 보내주세요.</p>
+  </section>
+
+  <section class="policy" data-lang="fr" hidden>
+    <h1>Politique de confidentialité de RBX Rewards</h1>
+    <p>Dernière mise à jour : 7 décembre 2026</p>
+    <p>RBX Rewards est une application gratuite de Fanta Apps. Vous gagnez des pièces grâce aux connexions quotidiennes, à la roue des prix, aux quiz, aux tâches et au visionnage d'annonces récompensées, et vous pouvez échanger vos pièces contre des Robux ou des cartes cadeaux. RBX Rewards est une application indépendante de Fanta Apps et n'est ni affiliée à Roblox Corporation, ni sponsorisée ni approuvée par elle ; Robux est une marque commerciale de Roblox Corporation.</p>
+
+    <h2>Compte anonyme et informations que nous collectons</h2>
+    <p>RBX Rewards ne demande ni votre nom, ni votre adresse e-mail, ni votre numéro de téléphone, ni votre mot de passe. Lorsque vous ouvrez l'application pour la première fois, un compte anonyme est créé automatiquement (un identifiant de compte généré aléatoirement) et n'est lié à aucune identité. Réinstaller l'application crée un nouveau compte et les pièces ne sont pas transférées.</p>
+    <p>Pour que les pièces, les connexions et les échanges fonctionnent, les données de votre compte anonyme sont stockées dans Google Cloud Firestore (serveurs situés dans la région asia-east1, Asie de l'Est), notamment : le solde de pièces et le total des pièces gagnées, les dates de connexion et la série de connexions consécutives, le nombre de tours de roue utilisés, les annonces récompensées visionnées, les réponses aux quiz, les tâches réclamées, votre code de parrainage et votre statut de parrainage, ainsi que les enregistrements d'échange. Ces données sont utilisées uniquement pour fournir les fonctionnalités de l'application, prévenir les abus et traiter les échanges. Elles ne sont ni vendues ni partagées avec des annonceurs.</p>
+    <p>L'application ne peut pas écrire directement dans la base de données. Toutes les modifications de pièces et d'échanges sont vérifiées et appliquées par notre propre serveur (rbx-api.genai.com.tw), et les données sont chiffrées en transit.</p>
+
+    <h2>Informations que vous fournissez lors d'un échange</h2>
+    <p>Pour échanger des Robux, vous fournissez le nom de votre compte Roblox et l'URL de votre Game Pass afin que nous puissions envoyer les Robux sur votre compte. Pour échanger une carte cadeau, vous choisissez une dénomination (300 NT$ à Taïwan ou 5 $US aux États-Unis, selon la région de votre appareil) ; le code de la carte cadeau s'affiche dans l'application lorsqu'il est prêt. Les enregistrements d'échange (article, montant, statut et heure) sont conservés avec votre compte anonyme afin que vous puissiez suivre la progression de l'échange.</p>
+
+    <h2>Parrainage</h2>
+    <p>Chaque compte dispose d'un code de parrainage aléatoire de 8 caractères, que vous pouvez consulter et copier sur l'écran Inviter des amis de l'application et partager vous-même. Lorsque vous saisissez le code d'un ami, les deux comptes sont liés afin que la récompense de parrainage puisse être accordée. Nous ne lisons pas vos contacts et n'obtenons pas les coordonnées de vos amis.</p>
+
+    <h2>Publicité et informations traitées par Google</h2>
+    <p>RBX Rewards utilise Google Mobile Ads pour afficher des annonces bannières et des annonces récompensées. Le SDK Google Mobile Ads peut collecter et partager l'identifiant publicitaire, l'adresse IP, les interactions avec les annonces, des informations de diagnostic et des identifiants d'appareil ou de compte à des fins de diffusion et de mesure des annonces, d'analyse et de prévention de la fraude. Une adresse IP peut être utilisée pour estimer une position approximative. Google chiffre les données du SDK en transit. Consultez la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a> pour plus de détails.</p>
+    <p>Après avoir visionné une annonce récompensée, AdMob envoie un rappel côté serveur vérifié par signature à notre serveur (rbx-api.genai.com.tw) contenant l'unité publicitaire, l'article de récompense, l'identifiant de transaction et votre identifiant de compte anonyme, afin d'attribuer des pièces ou des tours de roue. Ce rappel sert uniquement à attribuer la récompense.</p>
+    <p>Vous pouvez gérer la personnalisation des annonces dans les paramètres Google de votre appareil ou dans votre compte Google. L'application affiche les annonces telles que servies par le SDK et ne propose pas son propre paramètre de désactivation des annonces.</p>
+
+    <h2>Prévention des abus</h2>
+    <p>Pour prévenir les robots et la collecte frauduleuse de pièces, l'application utilise Firebase App Check et Google Play Integrity pour vérifier que les requêtes proviennent d'une installation authentique de l'application. Play Integrity traite des signaux d'intégrité de l'appareil ; consultez la documentation de Google pour plus de détails.</p>
+
+    <h2>Données locales</h2>
+    <p>Votre préférence de langue est stockée sur votre appareil. RBX Rewards n'utilise pas son propre service d'analyse ni de signalement des plantages.</p>
+
+    <h2>Conservation et suppression des données</h2>
+    <p>Vous pouvez supprimer votre compte depuis la page À propos de l'application. La suppression efface définitivement les données de votre compte anonyme, y compris les pièces, l'historique de connexion et de quiz, les tâches, le code de parrainage et les enregistrements d'échange, et ne peut pas être annulée. Rouvrir l'application crée un tout nouveau compte.</p>
+
+    <h2>Condition d'âge</h2>
+    <p>RBX Rewards est réservée aux adultes de 18 ans et plus. Nous ne fournissons pas l'application aux personnes de moins de 18 ans et ne collectons pas sciemment d'informations auprès de personnes de moins de 18 ans.</p>
+
+    <h2>Modifications et contact</h2>
+    <p>Cette politique peut être mise à jour lorsque l'application ou ses services changent. Les questions peuvent être envoyées à <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>.</p>
+  </section>
+
+  <section class="policy" data-lang="de" hidden>
+    <h1>Datenschutzerklärung für RBX Rewards</h1>
+    <p>Zuletzt aktualisiert: 7. Dezember 2026</p>
+    <p>RBX Rewards ist eine kostenlose App von Fanta Apps. Sie verdienen Münzen durch tägliche Check-ins, das Preisrad, Quizze, Aufgaben und das Ansehen von Rewarded Ads und können Münzen gegen Robux oder Geschenkkarten eintauschen. RBX Rewards ist eine unabhängige App von Fanta Apps und steht in keiner Verbindung zu Roblox Corporation, wird von ihr weder gesponsert noch unterstützt; Robux ist eine Marke der Roblox Corporation.</p>
+
+    <h2>Anonymes Konto und von uns erhobene Daten</h2>
+    <p>RBX Rewards fragt weder Ihren Namen noch Ihre E-Mail-Adresse, Telefonnummer oder Ihr Passwort ab. Beim ersten Öffnen der App wird automatisch ein anonymes Konto erstellt (eine zufällig generierte Konto-ID), das mit keiner Identität verknüpft ist. Eine Neuinstallation der App erstellt ein neues Konto, und Münzen werden nicht übertragen.</p>
+    <p>Damit Münzen, Check-ins und Einlösungen funktionieren, werden Ihre anonymen Kontodaten in Google Cloud Firestore gespeichert (Server in asia-east1, Ostasien), darunter: Münzsaldo und insgesamt verdiente Münzen, Anmeldedaten und Check-in-Serie, verwendete Raddrehungen, angesehene Rewarded Ads, Quizantworten, eingelöste Aufgaben, Ihr Empfehlungscode und Empfehlungsstatus sowie Einlösungsdatensätze. Diese Daten werden nur zur Bereitstellung der App-Funktionen, zur Missbrauchsprävention und zur Bearbeitung von Einlösungen verwendet. Sie werden nicht verkauft oder an Werbetreibende weitergegeben.</p>
+    <p>Die App kann nicht direkt in die Datenbank schreiben. Alle Münz- und Einlösungsänderungen werden von unserem eigenen Server (rbx-api.genai.com.tw) geprüft und angewendet, und die Daten werden bei der Übertragung verschlüsselt.</p>
+
+    <h2>Daten, die Sie bei einer Einlösung angeben</h2>
+    <p>Um Robux einzulösen, geben Sie Ihren Roblox-Kontonamen und Ihre Game-Pass-URL an, damit wir die Robux an Ihr Konto senden können. Um eine Geschenkkarte einzulösen, wählen Sie einen Betrag (300 NT$ in Taiwan oder 5 US$ in den Vereinigten Staaten, je nach Geräteeinstellung); der Geschenkkartencode wird in der App angezeigt, sobald er bereit ist. Einlösungsdatensätze (Artikel, Betrag, Status und Zeitpunkt) werden mit Ihrem anonymen Konto gespeichert, damit Sie den Fortschritt der Einlösung verfolgen können.</p>
+
+    <h2>Empfehlungen</h2>
+    <p>Jedes Konto verfügt über einen zufälligen 8-stelligen Empfehlungscode, den Sie auf dem Bildschirm „Freunde einladen" in der App einsehen und kopieren und selbst teilen können. Wenn Sie den Code eines Freundes eingeben, werden die beiden Konten verknüpft, damit die Empfehlungsprämie gewährt werden kann. Wir lesen Ihre Kontakte nicht und erhalten keine Kontaktdaten Ihrer Freunde.</p>
+
+    <h2>Werbung und von Google verarbeitete Daten</h2>
+    <p>RBX Rewards verwendet Google Mobile Ads zur Anzeige von Bannerwerbung und Rewarded Ads. Das Google Mobile Ads SDK kann Werbe-ID, IP-Adresse, Werbeinteraktionen, Diagnoseinformationen sowie Geräte- oder Kontokennungen erheben und teilen, um Werbung bereitzustellen und zu messen, Analysen durchzuführen und Betrug zu verhindern. Eine IP-Adresse kann zur Schätzung des ungefähren Standorts verwendet werden. Google verschlüsselt SDK-Daten bei der Übertragung. Weitere Informationen finden Sie in der <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
+    <p>Nachdem Sie eine Rewarded Ad angesehen haben, sendet AdMob einen signaturgeprüften serverseitigen Callback an unseren Server (rbx-api.genai.com.tw) mit der Werbeeinheit, dem Prämienartikel, der Transaktions-ID und Ihrer anonymen Konto-ID, damit Münzen oder Raddrehungen gutgeschrieben werden können. Dieser Callback dient nur der Gutschrift der Prämie.</p>
+    <p>Sie können die Werbepersonalisierung in den Google-Einstellungen Ihres Geräts oder in Ihrem Google-Konto verwalten. Die App zeigt Werbung so an, wie sie vom SDK bereitgestellt wird, und bietet keine eigene Einstellung zum Deaktivieren von Werbung.</p>
+
+    <h2>Missbrauchsprävention</h2>
+    <p>Um Bots und betrügerisches Münz-Farming zu verhindern, verwendet die App Firebase App Check und Google Play Integrity, um zu überprüfen, ob Anfragen von einer echten App-Installation stammen. Play Integrity verarbeitet Signale zur Geräteintegrität; weitere Informationen finden Sie in der Google-Dokumentation.</p>
+
+    <h2>Lokale Daten</h2>
+    <p>Ihre Spracheinstellung wird auf Ihrem Gerät gespeichert. RBX Rewards verwendet keinen eigenen Analyse- oder Absturzberichtsdienst.</p>
+
+    <h2>Datenspeicherung und Löschung</h2>
+    <p>Sie können Ihr Konto über die Seite „Über" in der App löschen. Durch das Löschen werden Ihre anonymen Kontodaten, einschließlich Münzen, Anmelde- und Quizverlauf, Aufgaben, Empfehlungscode und Einlösungsdatensätze, endgültig gelöscht und können nicht wiederhergestellt werden. Wenn Sie die App erneut öffnen, wird ein völlig neues Konto erstellt.</p>
+
+    <h2>Altersvoraussetzung</h2>
+    <p>RBX Rewards ist nur für Erwachsene ab 18 Jahren bestimmt. Wir stellen die App Personen unter 18 Jahren nicht zur Verfügung und erheben wissentlich keine Daten von Personen unter 18 Jahren.</p>
+
+    <h2>Änderungen und Kontakt</h2>
+    <p>Diese Richtlinie kann aktualisiert werden, wenn sich die App oder ihre Dienste ändern. Fragen können an <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a> gesendet werden.</p>
+  </section>
+
+  <footer>Fanta Apps · <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a></footer>
+</main>
+<script>
+  const selector = document.querySelector("#language");
+  const sections = [...document.querySelectorAll(".policy")];
+  const supported = new Set(sections.map(section => section.dataset.lang));
+  const preferred = navigator.language.toLowerCase();
+  const initial = preferred.startsWith("zh-tw") ? "zh-TW"
+    : preferred.startsWith("zh") ? "zh-TW"
+    : preferred.split("-")[0];
+  selector.value = supported.has(initial) ? initial : "en";
+  function showPolicy() {
+    const language = selector.value;
+    document.documentElement.lang = language;
+    for (const section of sections) section.hidden = section.dataset.lang !== language;
+  }
+  selector.addEventListener("change", showPolicy);
+  showPolicy();
+</script>
+</body>
+</html>
