@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for White Noise by Fanta Apps.">
+  <title>White Noise Privacy Policy | Fanta Apps</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17362e; background: #f0f7f3; }
+    body { max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; }
+    main { padding: 28px; border-radius: 20px; background: #fff; box-shadow: 0 8px 32px #16362d12; }
+    h1 { margin-top: 0; color: #17624f; }
+    label { display: block; margin-bottom: 24px; font-weight: 600; }
+    select { margin-left: 8px; padding: 8px; border: 1px solid #9db8aa; border-radius: 8px; font: inherit; }
+    .policy[hidden] { display: none; }
+    h2 { margin-top: 1.7em; font-size: 1.1rem; }
+    a { color: #17624f; }
+    footer { margin-top: 24px; color: #50665e; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <label for="language">Language
+    <select id="language" aria-label="Policy language">
+      <option value="en">English</option>
+      <option value="zh-TW">繁體中文</option>
+    </select>
+  </label>
+
+  <section class="policy" data-lang="en">
+    <h1>White Noise Privacy Policy</h1>
+    <p>Last updated: December 8, 2026</p>
+    <p>White Noise is a free app from Fanta Apps. The app does not require an account. Your sound choices, volume, mix, and timer settings are stored locally on your device and are not sent to Fanta Apps. All sounds are generated on your device; no audio is recorded or uploaded. The app works offline.</p>
+    <h2>Advertising and information processed by Google</h2>
+    <p>White Noise uses Google Mobile Ads to show a banner ad. The Google Mobile Ads SDK may collect and share IP address, ad interactions, diagnostic information, and device or account identifiers for advertising, measurement, analytics, and fraud prevention. An IP address may be used to estimate general location. Google encrypts SDK data in transit. Google's use of information is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>You can manage advertising personalization in your device's Google settings or your Google account. The app shows ads as served by the SDK and does not offer its own ad opt-out setting.</p>
+    <h2>Permissions and local data</h2>
+    <p>White Noise plays audio in the background through a foreground service, which shows a notification with playback controls while a sound is playing. Your settings are handled on your device. The app does not use its own analytics service and does not transmit your sound choices or usage.</p>
+    <h2>Children</h2>
+    <p>White Noise is a general-purpose utility and is not specifically designed for children. We do not knowingly collect personal information directly from children.</p>
+    <h2>Changes and contact</h2>
+    <p>This policy may be updated when the app or its services change. Questions can be sent to <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>.</p>
+  </section>
+
+  <section class="policy" data-lang="zh-TW" hidden>
+    <h1>白噪音隱私權政策</h1>
+    <p>最後更新：2026 年 12 月 8 日</p>
+    <p>白噪音由 Fanta Apps 免費提供，不需要建立帳戶。你的聲音選擇、音量、混音和定時設定都儲存在你的裝置，不會傳送給 Fanta Apps。所有聲音都在裝置上即時生成，不會錄音或上傳。App 可離線使用。</p>
+    <h2>廣告與 Google 處理的資訊</h2>
+    <p>本 App 使用 Google Mobile Ads 顯示橫幅廣告。Google Mobile Ads SDK 可能會收集並分享 IP 位址、廣告互動、診斷資訊，以及裝置或帳戶識別碼，用於提供及衡量廣告、分析與防詐欺。IP 位址可能用於估算大致位置。Google 會加密傳輸中的 SDK 資料。詳情請參閱<a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+    <p>你可以在裝置的 Google 設定或 Google 帳戶中管理廣告個人化。本 App 顯示 SDK 提供的廣告，沒有自己的廣告關閉設定。</p>
+    <h2>權限與本機資料</h2>
+    <p>白噪音透過前景服務在背景播放聲音，播放時會顯示帶有播放控制的通知。所有設定都在裝置上處理。本 App 不使用自有分析服務，也不會傳送你的聲音選擇或使用紀錄。</p>
+    <h2>兒童</h2>
+    <p>白噪音是一般用途工具，並非專為兒童設計。我們不會刻意直接向兒童收集個人資訊。</p>
+    <h2>政策變更與聯絡方式</h2>
+    <p>若 App 或服務有所變更，本政策可能隨之更新。如有問題，請寄信至 <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>。</p>
+  </section>
+
+  <footer>Fanta Apps · <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a></footer>
+</main>
+<script>
+  const selector = document.querySelector("#language");
+  const sections = [...document.querySelectorAll(".policy")];
+  const supported = new Set(sections.map(section => section.dataset.lang));
+  const preferred = navigator.language.toLowerCase();
+  const initial = preferred.startsWith("zh-tw") ? "zh-TW"
+    : preferred.startsWith("zh") ? "zh-TW"
+    : preferred.split("-")[0];
+  selector.value = supported.has(initial) ? initial : "en";
+  function showPolicy() {
+    const language = selector.value;
+    document.documentElement.lang = language;
+    for (const section of sections) section.hidden = section.dataset.lang !== language;
+  }
+  selector.addEventListener("change", showPolicy);
+  showPolicy();
+</script>
+</body>
+</html>
