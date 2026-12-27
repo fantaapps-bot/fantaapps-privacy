@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Offcut Planner by Fanta Apps.">
+  <title>Offcut Planner Privacy Policy | Fanta Apps</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17222e; background: #eef2f8; }
+    body { max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; }
+    main { padding: 28px; border-radius: 20px; background: #fff; box-shadow: 0 8px 32px #1522420f; }
+    h1 { margin-top: 0; color: #1552a1; }
+    label { display: block; margin-bottom: 24px; font-weight: 600; }
+    select { margin-left: 8px; padding: 8px; border: 1px solid #9fb0c8; border-radius: 8px; font: inherit; }
+    .policy[hidden] { display: none; }
+    h2 { margin-top: 1.7em; font-size: 1.1rem; }
+    a { color: #1552a1; }
+    footer { margin-top: 24px; color: #50607a; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <label for="language">Language
+    <select id="language" aria-label="Policy language">
+      <option value="en">English</option>
+      <option value="zh-TW">繁體中文</option>
+    </select>
+  </label>
+
+  <section class="policy" data-lang="en">
+    <h1>Offcut Planner Privacy Policy</h1>
+    <p>Last updated: December 27, 2026</p>
+    <p>Offcut Planner is a free app from Fanta Apps for planning straight cuts of bars, pipes and wood strips. The app does not require an account and does not use the internet. All projects, offcut stock, prices and PDF/ZIP backups you create are stored only in this app's local database on your device. Nothing is uploaded, synced or backed up to the cloud, and the app does not use analytics or crash-reporting services.</p>
+    <h2>Advertising</h2>
+    <p>This version of the app does not show any ads and does not integrate any advertising SDK.</p>
+    <h2>Exported files</h2>
+    <p>PDF work orders and ZIP backups you export are saved to your device's storage and are not encrypted by the app. Please keep and share these files responsibly.</p>
+    <h2>Children</h2>
+    <p>Offcut Planner is a general-purpose utility and is not specifically designed for children. We do not knowingly collect personal information directly from children.</p>
+    <h2>Changes and contact</h2>
+    <p>This policy may be updated when the app or its services change. Questions, or requests to delete data associated with your device, can be sent to <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>.</p>
+  </section>
+
+  <section class="policy" data-lang="zh-TW" hidden>
+    <h1>餘料排切隱私權政策</h1>
+    <p>最後更新：2026 年 12 月 27 日</p>
+    <p>餘料排切由 Fanta Apps 免費提供，用於規劃鋁條、管材、木條的一維直切。App 不需要建立帳戶，也不使用網路連線。你建立的專案、餘料庫、單價與匯出的 PDF／ZIP 備份，都只儲存在這支裝置的本機資料庫，不會上傳、不會同步，也不會備份到雲端；App 不使用任何分析或當機回報服務。</p>
+    <h2>廣告</h2>
+    <p>本版本 App 沒有任何廣告，也沒有整合任何廣告 SDK。</p>
+    <h2>匯出檔案</h2>
+    <p>你匯出的 PDF 工單與 ZIP 備份會儲存在裝置儲存空間，App 不會另外加密，請自行妥善保管及分享。</p>
+    <h2>兒童</h2>
+    <p>餘料排切是一般用途工具，並非專為兒童設計。我們不會刻意直接向兒童收集個人資訊。</p>
+    <h2>政策變更與聯絡方式</h2>
+    <p>若 App 或服務有所變更，本政策可能隨之更新。如有問題，或要求刪除與你的裝置相關的資料，請寄信至 <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>。</p>
+  </section>
+
+  <footer>Fanta Apps · <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a></footer>
+</main>
+<script>
+  const selector = document.querySelector("#language");
+  const sections = [...document.querySelectorAll(".policy")];
+  const supported = new Set(sections.map(section => section.dataset.lang));
+  const preferred = navigator.language.toLowerCase();
+  const initial = preferred.startsWith("zh-tw") ? "zh-TW"
+    : preferred.startsWith("zh") ? "zh-TW"
+    : preferred.split("-")[0];
+  selector.value = supported.has(initial) ? initial : "en";
+  function showPolicy() {
+    const language = selector.value;
+    document.documentElement.lang = language;
+    for (const section of sections) section.hidden = section.dataset.lang !== language;
+  }
+  selector.addEventListener("change", showPolicy);
+  showPolicy();
+</script>
+</body>
+</html>
