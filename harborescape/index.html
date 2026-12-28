@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Harbor Escape by Fanta Apps.">
+  <title>Harbor Escape Privacy Policy | Fanta Apps</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17362e; background: #f0f7f3; }
+    body { max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; }
+    main { padding: 28px; border-radius: 20px; background: #fff; box-shadow: 0 8px 32px #16362d12; }
+    h1 { margin-top: 0; color: #17624f; }
+    label { display: block; margin-bottom: 24px; font-weight: 600; }
+    select { margin-left: 8px; padding: 8px; border: 1px solid #9db8aa; border-radius: 8px; font: inherit; }
+    .policy[hidden] { display: none; }
+    h2 { margin-top: 1.7em; font-size: 1.1rem; }
+    a { color: #17624f; }
+    footer { margin-top: 24px; color: #50665e; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <label for="language">Language
+    <select id="language" aria-label="Policy language">
+      <option value="en">English</option>
+      <option value="zh-TW">繁體中文</option>
+    </select>
+  </label>
+
+  <section class="policy" data-lang="en">
+    <h1>Harbor Escape Privacy Policy</h1>
+    <p>Last updated: December 29, 2026</p>
+    <p>Harbor Escape is a free, fully offline puzzle game from Fanta Apps. It does not require an account, does not connect to the internet, and does not contain any advertising, analytics, tracking, or in-app purchase services. The app's WebView is configured to block all network loads.</p>
+    <h2>Data we collect</h2>
+    <p>None. Harbor Escape does not collect, transmit, or share any personal data, device identifiers, or usage information, and Fanta Apps has no server that receives information from the app.</p>
+    <h2>Local storage on your device</h2>
+    <p>Gameplay progress (completed levels, star counts, daily-challenge results, and preferences such as language, sound, and motion settings) is saved only in the app's local storage on your own device. This data never leaves your device. Uninstalling the app or clearing its storage permanently deletes this data, and Fanta Apps cannot recover or access it.</p>
+    <h2>Children</h2>
+    <p>Harbor Escape is a general-audience puzzle game. It collects no personal information from any user, including children.</p>
+    <h2>Changes and contact</h2>
+    <p>This policy may be updated if the app's functionality changes. Questions can be sent to <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>.</p>
+    <p>Because no data is collected or stored off your device, there is no account or server-side data for Fanta Apps to delete; clearing the app's local storage on your device removes all saved progress immediately.</p>
+  </section>
+
+  <section class="policy" data-lang="zh-TW" hidden>
+    <h1>港口大逃脫隱私權政策</h1>
+    <p>最後更新：2026 年 12 月 29 日</p>
+    <p>港口大逃脫是 Fanta Apps 提供的免費純離線益智遊戲。不需要建立帳號、不會連接網路，也沒有任何廣告、分析、追蹤或內購服務。App 內的 WebView 已設定為封鎖所有網路連線。</p>
+    <h2>我們收集的資料</h2>
+    <p>沒有。港口大逃脫不會收集、傳送或分享任何個人資料、裝置識別碼或使用紀錄，Fanta Apps 也沒有任何伺服器會接收此 App 傳出的資訊。</p>
+    <h2>裝置本機儲存</h2>
+    <p>遊戲進度（已完成關卡、星數、每日挑戰紀錄，以及語言、音效、動態效果等偏好設定）僅儲存在你裝置本機的 App 儲存空間內，不會離開你的裝置。解除安裝 App 或清除其儲存空間會永久刪除這些資料，Fanta Apps 無法復原或存取。</p>
+    <h2>兒童</h2>
+    <p>港口大逃脫是一般大眾益智遊戲，不會向任何使用者（包含兒童）收集任何個人資料。</p>
+    <h2>政策變更與聯絡方式</h2>
+    <p>若 App 功能有所變更，本政策可能隨之更新。如有問題，請寄信至 <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a>。</p>
+    <p>由於沒有任何資料被收集或儲存在裝置之外，Fanta Apps 端沒有帳號或伺服器端資料可供刪除；清除裝置上 App 的本機儲存空間即可立即移除所有已存的遊戲進度。</p>
+  </section>
+
+  <footer>Fanta Apps · <a href="mailto:fantaapps@gmail.com">fantaapps@gmail.com</a></footer>
+</main>
+<script>
+  const selector = document.querySelector("#language");
+  const sections = [...document.querySelectorAll(".policy")];
+  const supported = new Set(sections.map(section => section.dataset.lang));
+  const preferred = navigator.language.toLowerCase();
+  const initial = preferred.startsWith("zh") ? "zh-TW" : preferred.split("-")[0];
+  selector.value = supported.has(initial) ? initial : "en";
+  function showPolicy() {
+    const language = selector.value;
+    document.documentElement.lang = language;
+    for (const section of sections) section.hidden = section.dataset.lang !== language;
+  }
+  selector.addEventListener("change", showPolicy);
+  showPolicy();
+</script>
+</body>
+</html>
